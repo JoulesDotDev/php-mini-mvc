@@ -2,6 +2,10 @@
 
 function Component($path, $data = null)
 {
+    if (is_array($data)) {
+        extract($data);
+    }
+
     $page = _CONTEXT("_page");
     $component = ROOT_DIR . "/Views/Pages/$page/Components/$path.php";
 
@@ -13,8 +17,12 @@ function Component($path, $data = null)
     require $component;
 }
 
-function View($path = null)
+function View($path = null, $data = null)
 {
+    if (is_array($data)) {
+        extract($data);
+    }
+
     if (!$path) $path = _CONTEXT("_controller");
     _CONTEXT_SET("_page", $path);
 

@@ -20,7 +20,7 @@
 - Easy to load views and components
 
 ## Roadmap
-- Rate limiting
+- Completed Rate limiting!
 
 # Docs
 
