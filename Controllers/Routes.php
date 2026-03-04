@@ -2,6 +2,7 @@
 
 Routing::globalMiddleware([
     "Logging",
+    "RateLimit",
     "Csrf"
 ]);
 
