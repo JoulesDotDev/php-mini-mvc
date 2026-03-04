@@ -20,9 +20,7 @@
 - Easy to load views and components
 
 ## Roadmap
-- Rate limiting (optional)
-- HTMX + AlpineJS + TailwindCSS (+daisyui) Branch
-- ORM Branch
+- Rate limiting
 
 # Docs
 
